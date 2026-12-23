@@ -1,0 +1,10 @@
+body { margin: 0; font: 18px/1.5 system-ui, sans-serif; color: #17232e; }
+section, footer { padding: 40px 24px; }
+h1 { margin: 0; font-size: 44px; line-height: 1.1; }
+.hero { background: #17324d; color: white; }
+.button { display: inline-block; padding: 12px 20px; border-radius: 6px; background: #f2b36b; color: #17232e; text-decoration: none; }
+.tiles { display: flex; flex-wrap: wrap; gap: 16px; padding: 0; list-style: none; }
+.tiles li { flex: 1 1 200px; padding: 56px 20px 20px; background: #dfe6ec; }
+.work { display: grid; gap: 16px; padding: 0; list-style: none; }
+.work li { padding: 12px 20px; background: #dfe6ec; }
+footer { border-top: 1px solid #c4ced7; }

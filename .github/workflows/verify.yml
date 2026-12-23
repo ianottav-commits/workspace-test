@@ -1,0 +1,21 @@
+# The check GitHub itself requires before anything reaches development. The workspace may not change this file.
+name: verify
+on:
+  pull_request:
+    branches: [development]
+permissions:
+  contents: read
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    name: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - run: npm run build
+      - run: node check.mjs
