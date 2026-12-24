@@ -2,4 +2,4 @@
 
 A made-up website for testing an automated workflow. Nothing here is real, and it can be deleted at any time.
 
-Test OPEN 1798090244766
+Test TARGET 1798090346811
